@@ -1,0 +1,14 @@
+{
+  "name": "boomer-py",
+  "description": "Agent skills for BOOMER-PY ontology mapping analysis.",
+  "owner": {
+    "name": "Monarch Initiative"
+  },
+  "plugins": [
+    {
+      "name": "boomer",
+      "source": "./",
+      "description": "Portable BOOMER-PY ontology mapping analysis skill."
+    }
+  ]
+}
