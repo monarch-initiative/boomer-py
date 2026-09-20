@@ -1,0 +1,22 @@
+name: Synthetic competing device mappings
+description: Two equivalences compete with a strict subclass constraint.
+comments: Synthetic identifiers and illustrative priors, not curated source evidence.
+labels:
+  A:device: device (vocabulary A)
+  B:device: device (vocabulary B)
+  B:sensor: sensor (vocabulary B)
+facts:
+  - fact_type: ProperSubClassOf
+    sub: B:sensor
+    sup: B:device
+pfacts:
+  - fact:
+      fact_type: EquivalentTo
+      sub: A:device
+      equivalent: B:device
+    prob: 0.8
+  - fact:
+      fact_type: EquivalentTo
+      sub: A:device
+      equivalent: B:sensor
+    prob: 0.6

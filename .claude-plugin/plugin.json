@@ -1,0 +1,8 @@
+{
+  "name": "boomer",
+  "description": "Apply BOOMER-PY to uncertain ontology mappings and explain competing consistent assignments.",
+  "author": {
+    "name": "Monarch Initiative"
+  },
+  "repository": "https://github.com/monarch-initiative/boomer-py"
+}
