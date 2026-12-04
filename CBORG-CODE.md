@@ -117,11 +117,11 @@ uv run python -m boomer.cli merge file1.json file2.yaml -o merged.yaml -n "Combi
 ```
 
 ## Code Style Guidelines
-- **Python version**: Python 3.10+
+- **Python version**: Python 3.11+
 - **Project conventions**:
   - Do _not_ refactor existing code unless specifically requested.
   - Do _not_ revert or undo prior changes unless specifically requested.
-  - This is a Python 3.10+ project; feel free to use Python 3.10 idioms (e.g. PEP 604 unions).
+  - This is a Python 3.11+ project; feel free to use Python 3.10 idioms (e.g. PEP 604 unions).
 - **Typing**: Use strict typing with annotations
 - **Models**: Use pydantic models or dataclasses
 - **Naming**: 
