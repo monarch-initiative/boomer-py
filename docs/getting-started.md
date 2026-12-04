@@ -40,7 +40,7 @@ uv run pytest  # Run tests
 
 BOOMER requires:
 
-- Python 3.10+
+- Python 3.11+
 - NetworkX (for graph-based reasoning)
 - Pydantic (for data modeling)
 - Click (for the command-line interface)
